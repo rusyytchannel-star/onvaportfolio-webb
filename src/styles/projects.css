@@ -1,0 +1,61 @@
+/* TOOLS SECTION */
+.tools-section {
+  background: #000;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.tools-section h2 {
+  color: #fff;
+  font-size: 42px;
+  font-weight: 600;
+  margin-bottom: 50px;
+}
+
+/* GROUP */
+.tools-group {
+  margin-bottom: 60px;
+}
+
+.tools-title {
+  color: #aaa;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+/* ICON GRID */
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+  gap: 20px;
+  max-width: 600px;
+  margin: auto;
+  align-items: center;
+}
+
+/* ICON STYLE */
+.tools-grid img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  opacity: 0.95;
+  transition: all 0.3s ease;
+}
+
+.tools-grid img:hover {
+  transform: scale(1.15);
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .tools-section h2 {
+    font-size: 34px;
+  }
+
+  .tools-grid {
+    gap: 22px;
+  }
+}

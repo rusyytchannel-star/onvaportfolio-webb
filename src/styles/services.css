@@ -1,0 +1,79 @@
+/* Services Section */
+.skills-section {
+  padding: 90px 20px;
+  background: linear-gradient(
+    180deg,
+    #101010 0%,
+    #141414 50%,
+    #101010 100%
+  );
+}
+
+
+/* Reuse same title style as Skills */
+.section-title {
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  margin-bottom: 50px;
+  color: #ffffff;
+  text-align: left;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 1px;
+  background: rgba(255,255,255,0.4);
+  margin-top: 14px;
+}
+
+
+/* Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+/* Card */
+.service-card {
+  padding: 28px 26px;
+  background-color: #121212;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(5px);
+
+  font-size: 14px;
+  letter-spacing: 0.8px;
+  font-weight: 400;
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    background-color 0.35s ease;
+}
+
+/* Hover */
+.service-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 255, 255, 0.25);
+  background-color: #151515;
+}
+
+/* Title */
+.service-title {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+/* Description */
+.service-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #cfcfcf;
+  letter-spacing: 0.3px;
+}
